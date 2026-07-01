@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Твої кастомні кольори та теми */
+:root {
+  --color-bg: #f7f3f0;
+  --color-text: #4a3d35;
+  --color-border: #e5dad3;
+
+  --color-accent: #c49b86;
+  --color-accent-hover: #b58974;
+
+  --color-card-bg: #ffffff;
+}
+
+/* Базові стилі */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: system-ui, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
